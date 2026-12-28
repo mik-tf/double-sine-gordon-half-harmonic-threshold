@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-28. (DOI to be added)
+Version 1.0.1, 2026-12-28. (DOI: [10.5281/zenodo.25729832](https://doi.org/10.5281/zenodo.25729832))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25729832.svg)](https://doi.org/10.5281/zenodo.25729832)
 
 We prove global discrete eigenvalue count, global strict monotonicity `d(omega_D^2)/dR < 0` across all `R in (0, infinity)`, global uniqueness, and a certified 20-digit enclosure of the half-harmonic threshold `omega_D^2(R_*) = 1/4` (`omega_D(R_*) = 1/2`) for the one-dimensional double sine-Gordon kink fluctuation operator `L_{0,R} = -d_x^2 + U_R(x)`. Using the global Darboux factorization `L_{0,R} = A_R^* A_R` and supersymmetric partner `L_{1,R} = A_R A_R^* = -d_x^2 + 1 + Q_{1,R}(x)` with `Q_{1,R}(x) = -2 S / (cosh^2(x)(S + cosh^2(x)))` (`S = sinh^2 R`), pointwise comparison `-2 sech^2(x) < Q_{1,R}(x) < 0` proves that `L_{1,R}` has exactly one bound state `omega_D^2(R) in (0, 1)` for every `R > 0`, while `d Q_{1,R}/dR < 0` everywhere proves `d(omega_D^2)/dR < 0` on `(0, infinity)`. Combining Sturm bracketing, Riccati tail non-oscillation on `[X_*, infinity)`, a standalone zero-`libm` 106-bit C99 directed-rounding certifier, 60-digit working-precision `mpmath` cross-checks, and a standalone zero-`sorry` Lean 4.36.0 formalization certifies:
 
@@ -34,7 +36,7 @@ make check-sums     # verify SHA-256 digests in results/SHA256SUMS
 
 ## Cite as
 
-Michaël Perreault, *Certified Global Spectral Count, Monotonicity, and Half-Harmonic Resonance Threshold of the Double Sine-Gordon Kink*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Certified Global Spectral Count, Monotonicity, and Half-Harmonic Resonance Threshold of the Double Sine-Gordon Kink*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

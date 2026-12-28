@@ -27,7 +27,7 @@ header_title: "The double sine-Gordon half-harmonic threshold"
 
 **MSC 2020.** 35P15 (primary); 35Q51, 34L15, 65G40, 81T10 (secondary).
 
-*Version 1.0, 2026-12-28. Research note. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-28. DOI: [10.5281/zenodo.25729832](https://doi.org/10.5281/zenodo.25729832). Research note. This text is licensed under CC BY 4.0.*
 
 # A solitary wave with a tunable internal note {#sec.kink}
 

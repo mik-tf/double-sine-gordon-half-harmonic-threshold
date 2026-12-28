@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 35P15 (primary); 35Q51, 34L15, 65G40, 81T10 (secondary).
 
-*Version 1.0, 2026-12-28. Research paper. The text and figures are licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-28. DOI: [10.5281/zenodo.25729832](https://doi.org/10.5281/zenodo.25729832). Research paper. The text and figures are licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -402,7 +402,7 @@ Two scope boundaries apply cleanly. First, the spectral theorem is proved for th
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/double-sine-gordon-half-harmonic-threshold; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/double-sine-gordon-half-harmonic-threshold (DOI: 10.5281/zenodo.25729832).
 
 The top-level `verify.sh` script and `Makefile` provide self-contained verification:
 
