@@ -1,0 +1,8 @@
+code/build_verify/
+lean/.lake/
+__pycache__/
+*.pyc
+*.aux
+*.log
+*.out
+*.toc

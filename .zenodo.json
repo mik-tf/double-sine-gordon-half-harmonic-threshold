@@ -1,0 +1,34 @@
+{
+  "title": "Certified Global Spectral Count, Monotonicity, and Half-Harmonic Resonance Threshold of the Double Sine-Gordon Kink",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/double-sine-gordon-half-harmonic-threshold",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We prove global spectral uniqueness, global strict monotonicity, and a 20-digit computer-assisted enclosure for the half-harmonic resonance threshold omega_D^2(R_*) = 1/4 of the one-dimensional double sine-Gordon kink across all R in (0, infinity). Factoring L_{0,R} = A_R^* A_R yields the Darboux partner L_{1,R} = -d_x^2 + 1 + Q_{1,R}(x) with Q_{1,R}(x) = -2 S / (cosh^2(x)(S + cosh^2(x))) and S = sinh^2 R. Pointwise comparison -2 sech^2(x) &lt; Q_{1,R}(x) &lt; 0 proves L_{1,R} has exactly one discrete eigenvalue omega_D^2(R) in (0, 1) for every R &gt; 0, while d Q_{1,R}/dR &lt; 0 everywhere proves d(omega_D^2)/dR &lt; 0 on (0, infinity), giving global uniqueness of R_*. Combining Sturm bracketing, Riccati tail non-oscillation, a zero-libm 106-bit C99 directed-rounding certifier (-O0 == -O2 == UBSan, 0 FMA/hwsqrt/x87, 6/6 targeted sabotage rejections, 0 inward decimal endpoints), 60-digit working-precision mpmath cross-checks, and a standalone 0-sorry Lean 4.36.0 formalization (42 audited declarations across 161 public theorems), we certify R_* in [1.62274305836286673202, 1.62274305836286673203] and Hellmann-Feynman slope in [-0.416615974816, -0.416615974812] &lt; 0.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "double sine-Gordon equation",
+    "kink internal mode",
+    "half-harmonic threshold",
+    "Darboux factorization",
+    "Poschl-Teller comparison",
+    "Hellmann-Feynman monotonicity",
+    "computer-assisted proof",
+    "interval arithmetic",
+    "Lean 4"
+  ],
+  "language": "eng"
+}

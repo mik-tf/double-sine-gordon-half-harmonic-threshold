@@ -1,0 +1,13 @@
+PASS: Algebraic, Darboux, comparison, and dQ1/dR identities verified to < 1e-50
+R_* (60-dps L1, 52 sig): 1.622743058362866732022483592809274646210869779483199
+R_* (60-dps L0, 52 sig): 1.622743058362866732022483592809274652149226362117473
+|R_*_L1 - R_*_L0| = 5.93836e-36
+PASS: R_* strictly inside [1.62274305836280, 1.62274305836295] and [1.62274305836286673202, 1.62274305836286673203]
+R_lo_dbl (X=24): u=1.0686638765143e-5, u'=9.2521890680746e-6, nodes=0
+R_hi_dbl (X=24): u=-1.3337768383874e-5, first_neg_x=18.8125, nodes=1
+R_lo_20d (X=30): u=8.0450159124607e-11, u'=5.4655590557099e-11, nodes=0
+R_hi_20d (X=30): u=-2.0856863338884e-10, first_neg_x=28.1875, nodes=1
+Hellmann-Feynman slope (FD, eps=1e-14) = -0.416615974814040618121622142401
+Hellmann-Feynman slope (numerical HF integral approx) = -0.416615974814040618121622142395
+|slope_FD - slope_integral| = 6.07002e-30
+ALL MPMATH CROSS-CHECKS PASSED

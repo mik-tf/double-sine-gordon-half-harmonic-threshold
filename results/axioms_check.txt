@@ -1,0 +1,52 @@
+'DsgHalfHarmonic.darboux_AStar_A' does not depend on any axioms
+'DsgHalfHarmonic.darboux_A_AStar' does not depend on any axioms
+'DsgHalfHarmonic.U_1711_eq_U_R' depends on axioms: [propext]
+'DsgHalfHarmonic.U_R_zero' does not depend on any axioms
+'DsgHalfHarmonic.Q_1_zero' does not depend on any axioms
+'DsgHalfHarmonic.W_R_sq_sub_deriv' depends on axioms: [propext]
+'DsgHalfHarmonic.W_R_sq_add_deriv' depends on axioms: [propext]
+'DsgHalfHarmonic.W_R_hasDeriv' depends on axioms: [propext]
+'DsgHalfHarmonic.darboux_factorization_L0' depends on axioms: [propext]
+'DsgHalfHarmonic.darboux_factorization_L1' depends on axioms: [propext]
+'DsgHalfHarmonic.zero_mode_in_ker_A' depends on axioms: [propext]
+'DsgHalfHarmonic.Q_1_lt_zero' depends on axioms: [propext]
+'DsgHalfHarmonic.neg_two_sech2_lt_Q_1' depends on axioms: [propext]
+'DsgHalfHarmonic.Q_1_sandwich' depends on axioms: [propext]
+'DsgHalfHarmonic.Q_1_strictAnti_direct' depends on axioms: [propext]
+'DsgHalfHarmonic.Q_1_hasDeriv_R' depends on axioms: [propext]
+'DsgHalfHarmonic.Q_1_dR_neg' depends on axioms: [propext]
+'DsgHalfHarmonic.Q_1_strictAnti_via_deriv' depends on axioms: [propext]
+'DsgHalfHarmonic.at_most_one_bound_state_below_one' depends on axioms: [propext]
+'DsgHalfHarmonic.H1_orth_sech_pos' depends on axioms: [propext]
+'DsgHalfHarmonic.omega_D_sq_strictAnti' depends on axioms: [propext]
+'DsgHalfHarmonic.at_most_one_crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DsgHalfHarmonic.q_half_pos_and_lt_three_quarters' depends on axioms: [propext]
+'DsgHalfHarmonic.neg_two_S_div_C_sq_lt_Q_1' depends on axioms: [propext]
+'DsgHalfHarmonic.q_half_pos_of_tail_bound' depends on axioms: [propext]
+'DsgHalfHarmonic.riccati_tail_stays_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DsgHalfHarmonic.dsg_global_half_harmonic_uniqueness_and_enclosure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DsgHalfHarmonic.const_neg_one_not_shot' depends on axioms: [propext]
+'DsgHalfHarmonic.const_one_zero_not_shot' does not depend on any axioms
+'DsgHalfHarmonic.ConsistencyWitness.hyperbolic_spectral_model_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DsgHalfHarmonic.ConsistencyWitness.Q_toySpectralModel_omega2_ne_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DsgHalfHarmonic.ConsistencyWitness.hyperbolic_spectral_model_QSqrt2_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DsgHalfHarmonic.ConsistencyWitness.QSqrt2_omega2_zero_witness' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'DsgHalfHarmonic.RationalWitness.R_20d_order' depends on axioms: [propext, Quot.sound]
+'DsgHalfHarmonic.RationalWitness.R_20d_width_lt_1e12' depends on axioms: [propext, Quot.sound]
+'DsgHalfHarmonic.RationalWitness.R_dbl_order' depends on axioms: [propext, Quot.sound]
+'DsgHalfHarmonic.RationalWitness.R_dbl_width_lt_1e12' depends on axioms: [propext, Quot.sound]
+'DsgHalfHarmonic.RationalWitness.R_20d_nested_in_dbl' depends on axioms: [propext, Quot.sound]
+'DsgHalfHarmonic.RationalWitness.slope_certified_in_window' depends on axioms: [propext, Quot.sound]
+'DsgHalfHarmonic.RationalWitness.witness_pythagorean' depends on axioms: [propext, Quot.sound]
+'DsgHalfHarmonic.RationalWitness.witness_Q1_sandwich' depends on axioms: [propext, Quot.sound]
+'DsgHalfHarmonic.RationalWitness.witness_tail_bound' depends on axioms: [propext, Quot.sound]

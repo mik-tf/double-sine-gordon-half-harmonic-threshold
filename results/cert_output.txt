@@ -1,0 +1,28 @@
+Double Sine-Gordon Global Half-Harmonic Resonance Certifier (Zero-Libm C99, 106-bit DI)
+=== IEEE-754 Binary64 Outer Bracket (width <= 1.5011e-13 < 1e-12; encloses decimal [1.62274305836280, 1.62274305836295]) ===
+R_lo = 1.62274305836280 (dd=(0x1.9f6c16cd7aafdp+0, 0x0p+0, r=0x0p+0), bin64_out=[0x1.9f6c16cd7aafdp+0, 0x1.9f6c16cd7aafdp+0])
+R_hi = 1.62274305836295 (dd=(0x1.9f6c16cd7ada1p+0, 0x0p+0, r=0x0p+0), bin64_out=[0x1.9f6c16cd7ada1p+0, 0x1.9f6c16cd7ada1p+0])
+width <= 1.501021529294e-13 (hex=0x1.5200000000001p-43, order_ok=1 width_ok=1)
+X_star = 24.00
+R_lo: min v([0,X_*]) >= 2.581777135549e-07 (hex=0x1.1537597a3eaf2p-22), v(X_*) in [1.068663876514e-05, 1.068663876515e-05] (hex=[0x1.6695872b1135bp-17, 0x1.6695872b117b2p-17]), v'(X_*) in [9.252189068073e-06, 9.252189068076e-06] (hex=[0x1.3673b2ecead5p-17, 0x1.3673b2eceb113p-17])
+R_lo: tail q_lo(X_*) >= 7.499999999999e-01 (hex=0x1.7fffffffffffep-1, pos_ok=1 deriv_ok=1 tail_ok=1)
+R_hi: v(X_*) in [-1.333776838388e-05, -1.333776838387e-05] (hex=[-0x1.bf8a8eda7255ap-17, -0x1.bf8a8eda72161p-17]), first_negative_step_x = 18.8125 (sign_ok=1)
+Hellmann-Feynman slope d(omega_D^2)/dR |_{R_*} in [-0.416615974819, -0.416615974809] (dd=(-0x1.aa9d60cb45243p-2, 0x1.68e28c64f4ca8p-58, r=0x1.49b0163a3e37ap-38), hex=[-0x1.aa9d60cb59bf4p-2, -0x1.aa9d60cb30891p-2], slope_ok=1)
+=== 20-Digit Rational Bracket (exact width 1.0e-20 < 1e-12) ===
+R_lo = 1.62274305836286673202 (dd=(0x1.9f6c16cd7ac2ap+0, -0x1.5f1a0ccceb572p-54, r=0x1.a93ea0148543cp-102), bin64_out=[0x1.9f6c16cd7ac28p+0, 0x1.9f6c16cd7ac2bp+0])
+R_hi = 1.62274305836286673203 (dd=(0x1.9f6c16cd7ac2ap+0, -0x1.5f0e3e7c650ep-54, r=0x1.a93de32f7cdf3p-102), bin64_out=[0x1.9f6c16cd7ac28p+0, 0x1.9f6c16cd7ac2bp+0])
+width <= 1.000000000066e-20 (hex=0x1.79ca10c98e4fap-67, order_ok=1 width_ok=1)
+X_star = 30.00
+R_lo: min v([0,X_*]) >= 4.979870979231e-11 (hex=0x1.b608b9b5eafbap-35), v(X_*) in [8.044996448899e-11, 8.045035381194e-11] (hex=[0x1.61d29b86ab74dp-34, 0x1.61d30bbda202p-34]), v'(X_*) in [5.465542199771e-11, 5.465575916128e-11] (hex=[0x1.e0c111aea8b18p-35, 0x1.e0c1d40b37f4bp-35])
+R_lo: tail q_lo(X_*) >= 7.499999999999e-01 (hex=0x1.7fffffffffffep-1, pos_ok=1 deriv_ok=1 tail_ok=1)
+R_hi: v(X_*) in [-2.085688280003e-10, -2.085684386774e-10] (hex=[-0x1.caa5cfdfbfad5p-33, -0x1.caa597c4453bep-33]), first_negative_step_x = 28.1875 (sign_ok=1)
+Hellmann-Feynman slope d(omega_D^2)/dR |_{R_*} in [-0.416615974816, -0.416615974812] (dd=(-0x1.aa9d60cb45155p-2, -0x1.af24b29fd2f3bp-58, r=0x1.11699d3b7a258p-39), hex=[-0x1.aa9d60cb4da0bp-2, -0x1.aa9d60cb3c8ap-2], slope_ok=1)
+
+=== PAIRED CONTROL + TARGETED SABOTAGE SUITE (6 TESTS) ===
+  Test 1 (Swap R_lo/R_hi                  ): CTRL=PASS SAB=REJECTED mask=0000101 (OK)
+  Test 2 (R_lo = 1.62274305836300 (>R_*)  ): CTRL=PASS SAB=REJECTED mask=1100111 (OK)
+  Test 3 (R_hi = 1.62274305836270 (<R_*)  ): CTRL=PASS SAB=REJECTED mask=1111101 (OK)
+  Test 4 (Perturb tail bound (+1.0)       ): CTRL=PASS SAB=REJECTED mask=1111011 (OK)
+  Test 5 (Perturb HF slope window         ): CTRL=PASS SAB=REJECTED mask=1111110 (OK)
+  Test 6 (Width = 2e-12 (>1e-12)          ): CTRL=PASS SAB=REJECTED mask=1011111 (OK)
+ALL CERTIFICATIONS PASSED

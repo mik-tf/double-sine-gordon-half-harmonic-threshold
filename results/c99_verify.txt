@@ -1,0 +1,5 @@
+cert_O0: FMA=0 hwsqrt=0 x87=0 libm_needed=0 bad_math_sym=0
+cert_O2: FMA=0 hwsqrt=0 x87=0 libm_needed=0 bad_math_sym=0
+cert_ubsan: FMA=0 hwsqrt=0 x87=0 libm_needed=0 bad_math_sym=0
+PARITY: BYTE_IDENTICAL (-O0 == -O2 == UBSan)
+SABOTAGE: 6/6 targeted paired control+sabotage tests passed

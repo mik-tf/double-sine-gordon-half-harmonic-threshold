@@ -1,0 +1,6 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "dsg_half_harmonic",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

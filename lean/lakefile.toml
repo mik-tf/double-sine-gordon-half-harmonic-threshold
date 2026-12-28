@@ -1,0 +1,8 @@
+name = "dsg_half_harmonic"
+version = "0.1.0"
+defaultTargets = ["DsgHalfHarmonic"]
+
+[[lean_lib]]
+name = "DsgHalfHarmonic"
+roots = ["DsgHalfHarmonic"]
+globs = ["DsgHalfHarmonic", "DsgHalfHarmonic.+"]
